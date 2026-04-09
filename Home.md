@@ -1,4 +1,4 @@
-# Laboratorio # 2 de Redes y Datos Comunicaciones - Red SOHO
+# Laboratorio # 2 Redes y Comunicaciones de Datos - Red SOHO
 En los entornos de red modernos, el diseño y la configuración eficientes de los sistemas de comunicación son esenciales para garantizar la conectividad, la escalabilidad y la prestación adecuada de los servicios. Este laboratorio se centra en la implementación de una red SOHO, combinando tecnologías tanto cableadas como inalámbricas, junto con la segmentación lógica mediante VLAN.
 
 Mediante el uso de direcciones IPv4 y técnicas de subredes, la red se estructura para dar soporte a múltiples grupos de usuarios con diferentes requisitos. Además, se configuran y analizan servicios de red clave como DHCP para la asignación automática de direcciones IP, DNS para la resolución de dominios, NAT para la traducción de direcciones y protocolos de enrutamiento para la comunicación entre redes.
