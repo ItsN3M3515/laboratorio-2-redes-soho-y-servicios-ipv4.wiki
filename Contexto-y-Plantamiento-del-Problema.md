@@ -29,15 +29,15 @@ El equipo asumirá el rol de consultores en redes y comunicación de datos, enca
 
 * Configuración de Servicios de Red, de implementar y configurar los servicios necesarios para el funcionamiento de la red:
 
-* * DHCP 
-* * DNS 
-* * NAT 
-* * HTTP 
-* * Protocolos de enrutamiento 
+ * DHCP 
+ * DNS 
+ * NAT 
+ * HTTP 
+ * Protocolos de enrutamiento 
 
 * Evaluación y Validación Técnica, de verificar el correcto funcionamiento de la red mediante:
 
-* * Pruebas de conectividad
-* * Acceso a servicios web
-* * Simulación del flujo de datos en Packet Tracer
-* * Validación del cumplimiento de los modelos OSI y TCP/IP
+ * Pruebas de conectividad
+ * Acceso a servicios web
+ * Simulación del flujo de datos en Packet Tracer
+ * Validación del cumplimiento de los modelos OSI y TCP/IP
