@@ -1,9 +1,7 @@
 # Laboratorio # 2 Redes y Comunicaciones de Datos - Red SOHO
-En los entornos de red modernos, el diseño y la configuración eficientes de los sistemas de comunicación son esenciales para garantizar la conectividad, la escalabilidad y la prestación adecuada de los servicios. Este laboratorio se centra en la implementación de una red SOHO, combinando tecnologías tanto cableadas como inalámbricas, junto con la segmentación lógica mediante VLAN.
+Bienvenidos al desarrollo del Laboratorio No. 2: Redes SOHO y Servicios IPv4.
 
-Mediante el uso de direcciones IPv4 y técnicas de subredes, la red se estructura para dar soporte a múltiples grupos de usuarios con diferentes requisitos. Además, se configuran y analizan servicios de red clave como DHCP para la asignación automática de direcciones IP, DNS para la resolución de dominios, NAT para la traducción de direcciones y protocolos de enrutamiento para la comunicación entre redes.
-
-Mediante la simulación de la red en Cisco Packet Tracer, este laboratorio ofrece un enfoque práctico para comprender cómo fluyen los datos a través de dispositivos interconectados, reforzando tanto los conocimientos teóricos como las habilidades prácticas en redes.
+En este informe se presenta el proceso de diseño, implementación y validación de una red SOHO, integrando tecnologías LAN y WLAN junto con servicios fundamentales de red. A lo largo del documento, se abordan tanto los fundamentos teóricos como la aplicación práctica mediante herramientas de simulación, permitiendo evidenciar el comportamiento y funcionamiento de la red propuesta. El objetivo de este laboratorio es diseñar e implementar una topología de red eficiente utilizando direccionamiento IPv4, segmentación mediante VLANs y la configuración de servicios como DHCP, DNS, NAT y protocolos de enrutamiento dinámico.
 
 ***
 
