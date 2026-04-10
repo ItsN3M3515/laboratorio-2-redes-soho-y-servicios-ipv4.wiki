@@ -23,9 +23,9 @@ El equipo asumirá el rol de consultores en redes y comunicación de datos, enca
 
 3. Implementación en Cisco Packet Tracer, de construir el prototipo funcional de la red en Cisco Packet Tracer, incluyendo:
 
-* * Configuración de routers, switches, WLC y access points
-* * Creación de VLANs
-* * Integración de la red LAN/WLAN y enlaces WAN
+* Configuración de routers, switches, WLC y access points
+* Creación de VLANs
+* Integración de la red LAN/WLAN y enlaces WAN
 
 4. Configuración de Servicios de Red, de implementar y configurar los servicios necesarios para el funcionamiento de la red:
 
