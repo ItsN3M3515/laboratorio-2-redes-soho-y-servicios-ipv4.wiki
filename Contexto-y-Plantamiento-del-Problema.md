@@ -17,17 +17,17 @@ Mediante la simulación de la red en Cisco Packet Tracer, este laboratorio ofrec
 ## Roles de Equipo
 El equipo asumirá el rol de consultores en redes y comunicación de datos, encargados de diseñar, implementar y validar una solución de red SOHO que cumpla con los requerimientos técnicos planteados. En esto, definimos los siguentes roles.
 
-* Diseño de la Topología de Red, en que proponer una arquitectura de red eficiente que integre tecnologías LAN y WLAN, segmentación mediante VLANs y un esquema de direccionamiento IPv4 adecuado, considerando los requerimientos de capacidad y conectividad.
+1. Diseño de la Topología de Red, en que proponer una arquitectura de red eficiente que integre tecnologías LAN y WLAN, segmentación mediante VLANs y un esquema de direccionamiento IPv4 adecuado, considerando los requerimientos de capacidad y conectividad.
 
-* Planificación del Direccionamiento IPv4, es de diseñar el esquema de subneteo y la tabla de direccionamiento, asegurando una asignación óptima de direcciones IP para cada VLAN y dispositivo de la red.
+2. Planificación del Direccionamiento IPv4, es de diseñar el esquema de subneteo y la tabla de direccionamiento, asegurando una asignación óptima de direcciones IP para cada VLAN y dispositivo de la red.
 
-* Implementación en Cisco Packet Tracer, de construir el prototipo funcional de la red en Cisco Packet Tracer, incluyendo:
+3. Implementación en Cisco Packet Tracer, de construir el prototipo funcional de la red en Cisco Packet Tracer, incluyendo:
 
 * * Configuración de routers, switches, WLC y access points
 * * Creación de VLANs
 * * Integración de la red LAN/WLAN y enlaces WAN
 
-* Configuración de Servicios de Red, de implementar y configurar los servicios necesarios para el funcionamiento de la red:
+4. Configuración de Servicios de Red, de implementar y configurar los servicios necesarios para el funcionamiento de la red:
 
  * DHCP 
  * DNS 
@@ -35,7 +35,7 @@ El equipo asumirá el rol de consultores en redes y comunicación de datos, enca
  * HTTP 
  * Protocolos de enrutamiento 
 
-* Evaluación y Validación Técnica, de verificar el correcto funcionamiento de la red mediante:
+5. Evaluación y Validación Técnica, de verificar el correcto funcionamiento de la red mediante:
 
  * Pruebas de conectividad
  * Acceso a servicios web
