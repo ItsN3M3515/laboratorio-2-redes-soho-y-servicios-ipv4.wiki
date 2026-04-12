@@ -59,4 +59,5 @@ Esta configuración permite realizar tareas de monitoreo y administración sin n
 ## Configuración de DHCP
 
 El router R_SOHO fue configurado como servidor DHCP, creando pools de direcciones para cada VLAN. Esto permite la asignación automática de direcciones IP a los dispositivos finales.
+
 <img width="344" height="353" alt="image" src="https://github.com/user-attachments/assets/1d2609c7-489c-4ea5-a8ea-35b463d07b22" />
