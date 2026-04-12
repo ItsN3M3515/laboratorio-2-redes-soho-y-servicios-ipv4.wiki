@@ -27,6 +27,8 @@ Este análisis permitió definir la estructura general de la red y los dispositi
 ## 2. Diseño de la red
 <img width="1135" height="554" alt="image" src="https://github.com/user-attachments/assets/a728c4df-6c76-4911-bf32-7013076bf4a1" />
 
+Figura 2. Topología de red implementada en Cisco Packet Tracer, que integra la red SOHO, la red WAN (ISP) y la red de servidores con segmentación mediante VLANs y conectividad inalámbrica.
+
 Se diseñó una topología de red jerárquica que incluye:
 
 - **Red SOHO**: conformada por switches, dispositivos finales y un router principal.
