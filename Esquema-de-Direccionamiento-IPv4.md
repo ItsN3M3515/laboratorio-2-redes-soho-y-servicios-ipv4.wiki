@@ -64,6 +64,7 @@ A continuación se muestra una tabla representativa de la asignación de direcci
 Para validar la correcta asignación de direcciones IP mediante DHCP, se realizó la verificación en un equipo de usuario:
 
 <img width="436" height="281" alt="image" src="https://github.com/user-attachments/assets/192c3252-3589-4a35-a2ac-576aab6f752e" />
+
 Figura 1. Asignación de dirección IP mediante DHCP en un host de la VLAN 30.
 
 ---
