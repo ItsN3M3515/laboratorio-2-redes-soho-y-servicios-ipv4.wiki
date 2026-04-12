@@ -25,6 +25,7 @@ Este análisis permitió definir la estructura general de la red y los dispositi
 ---
 
 ## 2. Diseño de la red
+<img width="1135" height="554" alt="image" src="https://github.com/user-attachments/assets/a728c4df-6c76-4911-bf32-7013076bf4a1" />
 
 Se diseñó una topología de red jerárquica que incluye:
 
@@ -72,6 +73,7 @@ Se realizó la interconexión de todos los dispositivos respetando el diseño pr
 ## 5. Configuración de dispositivos
 
 ### 5.1 Configuración de VLANs
+<img width="562" height="235" alt="image" src="https://github.com/user-attachments/assets/eff56bc7-e362-4658-9e6e-646e3a6c1839" />
 
 Se crearon las VLANs en los switches y se asignaron los puertos correspondientes a cada una. Además, se configuraron enlaces troncales para permitir el paso de múltiples VLANs entre switches.
 
