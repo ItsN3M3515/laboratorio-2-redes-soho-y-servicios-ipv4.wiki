@@ -1,12 +1,12 @@
 ## Tabla de Contenido
-- [4.1 Configuración de VLANs](#41-configuración-de-vlans)
-- [4.2 Configuración del Router (Router-on-a-Stick)](#42-configuración-del-router-router-on-a-stick)
-- [4.3 Configuración del enrutamiento dinámico](#43-configuración-del-enrutamiento-dinámico)
-- [4.4 Configuración de acceso remoto](#44-configuración-de-acceso-remoto)
+- [1 Configuración de VLANs](#41-configuración-de-vlans)
+- [2 Configuración del Router (Router-on-a-Stick)](#42-configuración-del-router-router-on-a-stick)
+- [3 Configuración del enrutamiento dinámico](#43-configuración-del-enrutamiento-dinámico)
+- [4 Configuración de acceso remoto](#44-configuración-de-acceso-remoto)
 
 ---
 
-## 4.1 Configuración de VLANs
+## 1. Configuración de VLANs
 
 Se realizó la creación de VLANs en los switches de la red, con el fin de segmentar el tráfico y mejorar la organización lógica de la infraestructura.
 
@@ -23,7 +23,7 @@ Posteriormente, se asignaron los puertos correspondientes a cada VLAN en los swi
 
 ---
 
-## 4.2 Configuración del Router (Router-on-a-Stick)
+## 2. Configuración del Router (Router-on-a-Stick)
 
 Para permitir la comunicación entre VLANs, se implementó el método de enrutamiento conocido como **Router-on-a-Stick**, mediante la creación de subinterfaces en el router R_SOHO.
 
@@ -38,7 +38,7 @@ Además, se definieron las interfaces internas (`ip nat inside`) para permitir l
 
 ---
 
-## 4.3 Configuración del enrutamiento dinámico
+## 3. Configuración del enrutamiento dinámico
 
 Se implementó el protocolo de enrutamiento dinámico **OSPF (Open Shortest Path First)** en los routers de la red, permitiendo el intercambio automático de rutas entre la red SOHO y la red WAN (ISP).
 
@@ -48,7 +48,7 @@ Este protocolo fue seleccionado debido a su eficiencia, rápida convergencia y s
 
 ---
 
-## 4.4 Configuración de acceso remoto
+## 4. Configuración de acceso remoto
 
 Se configuró el acceso remoto al router mediante el protocolo Telnet, permitiendo la administración del dispositivo desde otros equipos de la red.
 
