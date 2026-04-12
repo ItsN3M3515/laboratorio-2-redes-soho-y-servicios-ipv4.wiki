@@ -1,11 +1,11 @@
 ## Tabla de Contenido
-- [5.1 Verificación de direccionamiento](#51-verificación-de-direccionamiento)
-- [5.2 Pruebas de conectividad (Ping)](#52-pruebas-de-conectividad-ping)
-- [5.3 Acceso a servicios web](#54-acceso-a-servicios-web)
+- [1 Verificación de direccionamiento](#51-verificación-de-direccionamiento)
+- [2 Pruebas de conectividad (Ping)](#52-pruebas-de-conectividad-ping)
+- [3 Acceso a servicios web](#54-acceso-a-servicios-web)
 
 ---
 
-## 5.1 Verificación de direccionamiento
+## 1. Verificación de direccionamiento
 <img width="438" height="277" alt="image" src="https://github.com/user-attachments/assets/65abecbf-8c9e-4d8c-b9ed-6421e3f52b9d" />
 
 Se verificó la correcta asignación de direcciones IP en los dispositivos finales mediante el comando `ipconfig`, confirmando que el servicio DHCP asigna direcciones dentro del rango correspondiente a cada VLAN.
@@ -14,7 +14,7 @@ Esta verificación permite asegurar que los dispositivos reciben correctamente s
 
 ---
 
-## 5.2 Pruebas de conectividad (Ping)
+## 2. Pruebas de conectividad (Ping)
 <img width="413" height="186" alt="image" src="https://github.com/user-attachments/assets/33cdfb38-fa87-42fe-86dc-e4ce567a4c70" />
 
 Se realizaron pruebas de conectividad utilizando el comando `ping` para validar la comunicación entre dispositivos dentro de la red.
@@ -30,7 +30,7 @@ Los resultados obtenidos confirmaron que la comunicación dentro de cada red loc
 ---
 
 
-## 5.3 Acceso a servicios web
+## 3. Acceso a servicios web
 <img width="884" height="680" alt="image" src="https://github.com/user-attachments/assets/fe3fa3ee-0f85-4e8e-a9de-4b2b1e9175c1" />
 
 Se verificó el acceso al servidor web desde diferentes dispositivos de la red, utilizando un navegador web.
