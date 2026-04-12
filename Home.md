@@ -22,14 +22,12 @@ Diseñar e implementar una red SOHO en Cisco Packet Tracer que garantice conecti
 ## 📑 Estructura del Documento
 
 ### 1️⃣ Fundamentos
-
 - [[Contexto y Planteamiento del Problema]]
-- [[Marco Teórico]]
+- [[Marco Teorico]]
 
 ---
 
 ### 2️⃣ Desarrollo de la Solución
-
 - [[Metodología de Resolución del Problema]]
 - [[Configuración de la red]]
 - [[Esquema de Direccionamiento IPv4]]
@@ -38,12 +36,10 @@ Diseñar e implementar una red SOHO en Cisco Packet Tracer que garantice conecti
 ---
 
 ### 3️⃣ Cierre del Proyecto
-
 - [[Resultados y análisis]]
 - [[Retos encontrados y alternativas de implementación]]
-- [[Conclusiones]]
-- [[Referencias]]
-- [[Declaración del uso de la inteligencia artificial]]
+- [[Conclusiones y referencias]]
+- [[Declaracion del uso de la inteligencia artificial]]
 
 ---
 
