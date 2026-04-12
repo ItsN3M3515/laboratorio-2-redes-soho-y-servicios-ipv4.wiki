@@ -1,10 +1,10 @@
 ## Tabla de Contenido
-- [6.1 Análisis del flujo de datos](#61-análisis-del-flujo-de-datos)
-- [6.2 Funcionamiento de los servicios de red](#62-funcionamiento-de-los-servicios-de-red)
+- [1 Análisis del flujo de datos](#61-análisis-del-flujo-de-datos)
+- [2 Funcionamiento de los servicios de red](#62-funcionamiento-de-los-servicios-de-red)
 
 ---
 
-## 6.1 Análisis del flujo de datos
+## 1. Análisis del flujo de datos
 
 El flujo de datos en la red implementada se evaluó mediante pruebas de conectividad entre dispositivos pertenecientes a diferentes VLANs y hacia los servidores ubicados en la red externa.
 
@@ -29,7 +29,7 @@ Este comportamiento evidencia la correcta integración entre la red local y la r
 
 ---
 
-## 6.2 Funcionamiento de los servicios de red
+## 2. Funcionamiento de los servicios de red
 
 ### DHCP
 
