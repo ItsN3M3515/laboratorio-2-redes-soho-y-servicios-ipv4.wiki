@@ -8,6 +8,8 @@
 ## 1. Verificación de direccionamiento
 <img width="438" height="277" alt="image" src="https://github.com/user-attachments/assets/65abecbf-8c9e-4d8c-b9ed-6421e3f52b9d" />
 
+Figura 4. Verificación de la asignación de direcciones IP mediante el comando ipconfig, evidenciando la configuración correcta de IP, máscara de subred y puerta de enlace en un host de la VLAN 30.
+
 Se verificó la correcta asignación de direcciones IP en los dispositivos finales mediante el comando `ipconfig`, confirmando que el servicio DHCP asigna direcciones dentro del rango correspondiente a cada VLAN.
 
 Esta verificación permite asegurar que los dispositivos reciben correctamente su dirección IP, máscara de subred, gateway y servidor DNS.
@@ -16,6 +18,8 @@ Esta verificación permite asegurar que los dispositivos reciben correctamente s
 
 ## 2. Pruebas de conectividad (Ping)
 <img width="413" height="186" alt="image" src="https://github.com/user-attachments/assets/33cdfb38-fa87-42fe-86dc-e4ce567a4c70" />
+
+Figura 5. Prueba de conectividad mediante el comando ping hacia el dominio lg.net, evidenciando la comunicación exitosa y la resolución de nombres a través del servidor DNS.
 
 Se realizaron pruebas de conectividad utilizando el comando `ping` para validar la comunicación entre dispositivos dentro de la red.
 
