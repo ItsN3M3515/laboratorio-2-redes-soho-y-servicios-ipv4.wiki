@@ -22,7 +22,7 @@ Diseñar e implementar una red SOHO en Cisco Packet Tracer que garantice conecti
 ## 📑 Estructura del Documento
 
 ### 1️⃣ Fundamentos
-- [[Contexto y Planteamiento del Problema]]
+- [[Contexto y Plantamiento del Problema]]
 - [[Marco Teorico]]
 
 ---
