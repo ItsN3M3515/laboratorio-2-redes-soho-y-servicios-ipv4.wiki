@@ -37,6 +37,8 @@ Los resultados obtenidos confirmaron que la comunicación dentro de cada red loc
 ## 3. Acceso a servicios web
 <img width="884" height="680" alt="image" src="https://github.com/user-attachments/assets/fe3fa3ee-0f85-4e8e-a9de-4b2b1e9175c1" />
 
+Figura 6. Acceso al servidor web mediante el dominio lg.net desde un navegador en Cisco Packet Tracer, evidenciando la correcta integración de los servicios DNS y HTTP.
+
 Se verificó el acceso al servidor web desde diferentes dispositivos de la red, utilizando un navegador web.
 
 Las pruebas realizadas evidenciaron que:
